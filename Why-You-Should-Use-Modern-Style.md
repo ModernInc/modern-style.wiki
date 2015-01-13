@@ -105,7 +105,7 @@ Lets look back at our css.
 
 Our selectors are overly complex and they don't have very meaningful names either. Enter our hero [http://bem.info](BEM). BEM stands for Block Element Modifier. If we think of a nav, the first div would be our block element of nav. Blocks are the larger elements in your HTML, other examples of common blocks are sidebars, comments section, articles, footers, and heros. A note here, a block can live in another block. In the case of our CSS above it looks like we have two Blocks, team and curators.
 
-ELements are the next part of BEM. Elements live in their unique block. We have a curator-name and a lead element. Because I know where this code comes from, lead is not actually an element but a modifier which we will cover shortly. BEM has naming rules for CSS selectors, I'm gonna rewrite my CSS with these naming rules so you can see them.
+Elements are the next part of BEM. Elements live in their unique block. We have a curator-name and a lead element. Because I know where this code comes from, lead is not actually an element but a modifier which we will cover shortly. BEM has naming rules for CSS selectors, I'm gonna rewrite my CSS with these naming rules so you can see them.
 
 
 ```css
