@@ -24,7 +24,7 @@ Shorthand first, followed by color and then image properties based on their rela
 ### Font File
 ```
 @font-face
-    font – I don't like this shorthand
+    font – Avoid if Possible
     font-family
     font-weight
     font-style
