@@ -67,10 +67,10 @@ Shorthand first, followed by color and then image properties based on their rela
 - `list-style`
 - `counter-increment`
 - `counter-reset`
-- `orphans` [[Can I Use?](http://caniuse.com/#search=orphans)]
 
-### Low Browser Support - Don't use
-- `hyphens`
+**Low Browser Support - Not Recommended**
+- `orphans` [[Can I Use?](http://caniuse.com/#search=orphans)]
+- `hyphens` [[Can I Use?](http://caniuse.com/#search=hyphens)]
 - `line-break`
 - `text-combine-upright`
 - `text-justify`
@@ -94,7 +94,7 @@ Shorthand first, followed by color and then image properties based on their rela
 - `z-index`
 
 ### box-sizing
-- `display` - when not flex
+- `display` [when not flex]
 - `appearance`
 - `box-decoration-break`
 
@@ -113,7 +113,7 @@ Shorthand first, followed by color and then image properties based on their rela
 
 ## Flex
 ### Parent
-- `display` - when flex
+- `display` [when flex]
 - `flex-flow`
 - `justify-content`
 - `align-items`
@@ -125,7 +125,7 @@ Shorthand first, followed by color and then image properties based on their rela
 - `align-self`
 
 ## Column
-Needs more browser support
+Not enough browser support to implement yet.
 
 ## Table
 - `caption-side`
