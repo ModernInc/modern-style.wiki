@@ -1,7 +1,7 @@
 ### Background
 Shorthand first, followed by color and then image properties based on their relationship to the box model.
 
-- `background` – I don't like this shorthand
+- `background` – Avoid if Possible
 - `background-color`
 - `background-image`
 
@@ -11,10 +11,7 @@ Shorthand first, followed by color and then image properties based on their rela
 - `background-origin`
 - `background-size`
 - `background-clip`
-
-**Some Browser support - Use with discretion**
-
-- `filter`
+- `filter` [[Can I Use?](http://caniuse.com/#feat=css-filters)]
 
 ### Typography
 **Properties located in partials**
