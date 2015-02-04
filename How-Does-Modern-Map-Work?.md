@@ -1,1 +1,1 @@
-IZAK HURRY UP AND TYPE ME!
+Magic. Magic so powerful we don't have documentation for it yet!
