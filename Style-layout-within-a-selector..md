@@ -67,9 +67,7 @@ Shorthand first, followed by color and then image properties based on their rela
 - `list-style`
 - `counter-increment`
 - `counter-reset`
-
-### Some Browser support - Use with discretion
-- `orphans`
+- `orphans` [[Can I Use?](http://caniuse.com/#search=orphans)]
 
 ### Low Browser Support - Don't use
 - `hyphens`
